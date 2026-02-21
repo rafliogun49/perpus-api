@@ -1,0 +1,18 @@
+[project]
+name = "perpus-api"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "alembic>=1.18.4",
+    "fastapi>=0.129.0",
+    "scalar-fastapi>=1.6.2",
+    "sqlmodel>=0.0.34",
+    "uvicorn>=0.41.0",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.15.2",
+]

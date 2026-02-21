@@ -1,0 +1,4 @@
+line-length = 120
+
+[per-file-ignores]
+"migrations/*" = ["E402", "F401"]
